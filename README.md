@@ -74,7 +74,3 @@ MRI data and pretrained weights are not redistributed here. Follow each provider
 `requirements.txt` is a dependency list, not a tested exact environment or a claim about the original software versions. Each new run writes `environment.json`, `requirements-resolved.txt`, and `run_config.json`. The source notebook’s saved CPU-version printout was not sufficient to identify the GPU training environment. No verified container or original environment lockfile is included.
 
 No new MRI training or inference was performed when preparing this repository. The original checkpoint files and complete subject-level prediction CSVs were not part of the provided attachment. Aggregate tables cannot regenerate bootstrap CIs. See `docs/REPRODUCIBILITY.md` for why cleaned reruns may differ numerically.
-
-## Citation
-
-Hemshankar Laugi, Haiyang Tang, and Xi Zhu. “Transfer Learning for Alzheimer’s MRI Classification: A Subject-Level Study of ImageNet and RadImageNet Pretraining.” Accepted to the IEEE BIBM ML4BMI workshop, 2026.
