@@ -1,7 +1,5 @@
 # Transfer learning for Alzheimer’s MRI classification
 
-Code for **Transfer Learning for Alzheimer’s MRI Classification: A Subject-Level Study of ImageNet and RadImageNet Pretraining**, by Hemshankar Laugi and Haiyang Tang. Accepted to the IEEE BIBM ML4BMI workshop (2026).
-
 We compare seven ResNet-50 configurations: scratch/full and ImageNet or RadImageNet with frozen, partial, or full adaptation. We also study limited training labels and an age ≥60 sensitivity cohort. Evaluation is at the subject level: all images from one person stay in the same split, and slice probabilities are averaged for one prediction per person.
 
 The results do not establish a consistent pretraining-source advantage. Performance decreased after age restriction, but age balance and reduced sample size cannot be separated. This is research code, not a clinical diagnostic tool.
